@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     # Pinned, so a new Rust release does not fail the build
     env:
-      STABLE: 1.99.0
+      STABLE: 1.100.0
       NIGHTLY: nightly-2026-10-30
     steps:
       - uses: actions/checkout@v7
